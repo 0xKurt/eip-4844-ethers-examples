@@ -1,0 +1,28 @@
+{
+  "name": "eip-4844-ethers-examples",
+  "version": "1.0.0",
+  "description": "Simple EIP-4844 blob transaction tutorial",
+  "type": "module",
+  "scripts": {
+    "blob": "tsx scripts/send-blob.ts",
+    "blob-contract": "tsx scripts/send-blob-contract.ts"
+  },
+  "keywords": [
+    "ethereum",
+    "blob",
+    "eip-4844",
+    "ethers"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ethers": "^6.16.0",
+    "kzg-wasm": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

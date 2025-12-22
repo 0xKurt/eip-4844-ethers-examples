@@ -134,9 +134,8 @@ Working public RPC endpoints for Sepolia (blob transaction support):
 - `https://1rpc.io/sepolia`
 - `https://ethereum-sepolia-rpc.publicnode.com`
 - `https://eth-sepolia.api.onfinality.io/public`
+- `https://0xrpc.io/sep`
 - `https://sepolia.infura.io/v3/YOUR_API_KEY` (requires account)
-- `https://eth-sepolia.g.alchemy.com/v2/YOUR_API_KEY` (requires account)
-
 ---
 
 ## Technical Details
